@@ -1,4 +1,4 @@
-const BASE_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:7000/api";
+const BASE_URL = process.env.NEXT_PUBLIC_API_URL;
   // const BASE_URL="http://localhost:7000/api";
 function getToken(): string | null {
   if (typeof window === "undefined") return null;
