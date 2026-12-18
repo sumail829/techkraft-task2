@@ -51,7 +51,7 @@ export const addFavourite = (propertyId: string) =>
   });
 
 export const removeFavourite = (propertyId: string) =>
-  request<{ message: string }>(`/favourite/${propertyId}`, {
+  request<{ message: string }>(`/api/favourite/${propertyId}`, {
     method: "DELETE",
   });
 
