@@ -31,20 +31,20 @@ export const register = (body: {
   name: string;
   email: string;
   password: string;
-}) => request<{ message: string }>("/user/create", { method: "POST", body: JSON.stringify(body) });
+}) => request<{ message: string }>("/api/user/create", { method: "POST", body: JSON.stringify(body) });
 
 export const login = (body: { email: string; password: string }) =>
-  request<{ message: string; token: string; user: User }>("/user/login", {
+  request<{ message: string; token: string; user: User }>("/api/user/login", {
     method: "POST",
     body: JSON.stringify(body),
   });
 
 
 export const getFavourites = () =>
-  request<{ favourites: Favourite[] }>("/favourite/my");
+  request<{ favourites: Favourite[] }>("/api/favourite/my");
 
 export const addFavourite = (propertyId: string) =>
-  request<{ message: string; favourite: Favourite }>("/favourite/add", {
+  request<{ message: string; favourite: Favourite }>("/api/favourite/add", {
     method: "POST",
     body: JSON.stringify({ propertyId }),
   });
